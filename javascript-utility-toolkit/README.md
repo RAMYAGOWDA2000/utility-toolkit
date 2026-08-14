@@ -411,5 +411,3 @@ module.exports = {
     repeat
 };
 ```
-
-They
